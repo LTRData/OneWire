@@ -1,5 +1,9 @@
 # OneWire
 
+**Maintenance status:** This LTRData fork is actively maintained and modernized for cross-platform .NET IoT applications, using System.Device.Gpio for access to I²C-connected peripherals.
+
+Development guidance: [AGENTS.md](AGENTS.md), [ARCHITECTURE.md](ARCHITECTURE.md), [BUILD.md](BUILD.md), [CONTRIBUTING.md](CONTRIBUTING.md).
+
 1-Wire access through DS2482-100 and DS2482-800 I2C bridges, using `System.Device.Gpio`.
 
 This is the LTRData fork of [Rinsen/OneWire](https://github.com/Rinsen/OneWire), originally developed by Fredrik Rinsén. The current library is packaged as [LTRData.Rinsen.IoT.OneWire](https://www.nuget.org/packages/LTRData.Rinsen.IoT.OneWire); its namespace remains `Rinsen.IoT.OneWire`.
